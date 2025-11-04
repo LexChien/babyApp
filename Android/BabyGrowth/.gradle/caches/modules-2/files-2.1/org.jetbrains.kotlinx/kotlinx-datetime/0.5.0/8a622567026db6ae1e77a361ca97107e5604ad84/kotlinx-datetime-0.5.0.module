@@ -1,0 +1,987 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.kotlinx",
+    "module": "kotlinx-datetime",
+    "version": "0.5.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.6.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-datetime-metadata-0.5.0.jar",
+          "url": "kotlinx-datetime-0.5.0.jar",
+          "size": 20944,
+          "sha512": "9fbb5f0abc59dcb167f8a5cb6e9f81b1c26830fe2ae1a74396ccb05df4cec3620f257b6a50389501144d8fa595496965a856c9ff028433c71de20c20f42a19af",
+          "sha256": "c68fc909255622768621df6cec116929fdf9fabd09d70260e4c56058a1113e20",
+          "sha1": "748efda46b9fa7cbad359be957fc36eb37e15548",
+          "md5": "7df34f82d52beb26e28e2a312bbe0d84"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "kotlinx-datetime-kotlin-0.5.0-sources.jar",
+          "url": "kotlinx-datetime-0.5.0-sources.jar",
+          "size": 82418,
+          "sha512": "8de4495c0369ee1430298c07ad95f1c21df807394b12d8c66b1608e7cdb7d2995b8905df986b8ac6f424593ea1f54a7b218e5b5a284b32c9917ed96a7093b703",
+          "sha256": "f7961af652867b2f7c7fad6937f6191369bdf790e13152ddea930b46a224a4aa",
+          "sha1": "9d0caf921511b4307bb2e287d046cd2b1fbb3562",
+          "md5": "b54a0975a6e48c4b4ef92297c846fae0"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosarm64/0.5.0/kotlinx-datetime-iosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosarm64/0.5.0/kotlinx-datetime-iosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosarm64/0.5.0/kotlinx-datetime-iosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iossimulatorarm64/0.5.0/kotlinx-datetime-iossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iossimulatorarm64/0.5.0/kotlinx-datetime-iossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iossimulatorarm64/0.5.0/kotlinx-datetime-iossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosx64/0.5.0/kotlinx-datetime-iosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosx64/0.5.0/kotlinx-datetime-iosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-iosx64/0.5.0/kotlinx-datetime-iosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-iosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-js/0.5.0/kotlinx-datetime-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-js/0.5.0/kotlinx-datetime-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-js/0.5.0/kotlinx-datetime-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-jvm/0.5.0/kotlinx-datetime-jvm-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-jvm",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-jvm/0.5.0/kotlinx-datetime-jvm-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-jvm",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-jvm/0.5.0/kotlinx-datetime-jvm-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-jvm",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxArm32HfpApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm32_hfp",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxarm32hfp/0.5.0/kotlinx-datetime-linuxarm32hfp-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxarm32hfp",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxArm32HfpSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm32_hfp",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxarm32hfp/0.5.0/kotlinx-datetime-linuxarm32hfp-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxarm32hfp",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxarm64/0.5.0/kotlinx-datetime-linuxarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxarm64/0.5.0/kotlinx-datetime-linuxarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxx64/0.5.0/kotlinx-datetime-linuxx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-linuxx64/0.5.0/kotlinx-datetime-linuxx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-linuxx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosarm64/0.5.0/kotlinx-datetime-macosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosarm64/0.5.0/kotlinx-datetime-macosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosarm64/0.5.0/kotlinx-datetime-macosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosx64/0.5.0/kotlinx-datetime-macosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosx64/0.5.0/kotlinx-datetime-macosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-macosx64/0.5.0/kotlinx-datetime-macosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-macosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-mingwx64/0.5.0/kotlinx-datetime-mingwx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-mingwx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-mingwx64/0.5.0/kotlinx-datetime-mingwx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-mingwx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosarm64/0.5.0/kotlinx-datetime-tvosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosarm64/0.5.0/kotlinx-datetime-tvosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosarm64/0.5.0/kotlinx-datetime-tvosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvossimulatorarm64/0.5.0/kotlinx-datetime-tvossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvossimulatorarm64/0.5.0/kotlinx-datetime-tvossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvossimulatorarm64/0.5.0/kotlinx-datetime-tvossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosx64/0.5.0/kotlinx-datetime-tvosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosx64/0.5.0/kotlinx-datetime-tvosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "tvosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-tvosx64/0.5.0/kotlinx-datetime-tvosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-tvosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-wasm-js/0.5.0/kotlinx-datetime-wasm-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-wasm-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-wasm-js/0.5.0/kotlinx-datetime-wasm-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-wasm-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-wasm-js/0.5.0/kotlinx-datetime-wasm-js-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-wasm-js",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm32/0.5.0/kotlinx-datetime-watchosarm32-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm32",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm32/0.5.0/kotlinx-datetime-watchosarm32-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm32",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm32/0.5.0/kotlinx-datetime-watchosarm32-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm32",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm64/0.5.0/kotlinx-datetime-watchosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm64/0.5.0/kotlinx-datetime-watchosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosarm64/0.5.0/kotlinx-datetime-watchosarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosdevicearm64/0.5.0/kotlinx-datetime-watchosdevicearm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosdevicearm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosdevicearm64/0.5.0/kotlinx-datetime-watchosdevicearm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosdevicearm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosdevicearm64/0.5.0/kotlinx-datetime-watchosdevicearm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosdevicearm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchossimulatorarm64/0.5.0/kotlinx-datetime-watchossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchossimulatorarm64/0.5.0/kotlinx-datetime-watchossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchossimulatorarm64/0.5.0/kotlinx-datetime-watchossimulatorarm64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchossimulatorarm64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosx64/0.5.0/kotlinx-datetime-watchosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosx64/0.5.0/kotlinx-datetime-watchosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosx64",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "name": "watchosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-datetime-watchosx64/0.5.0/kotlinx-datetime-watchosx64-0.5.0.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-datetime-watchosx64",
+        "version": "0.5.0"
+      }
+    }
+  ]
+}

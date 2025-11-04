@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml:2:13-83
+INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml:2:13-83
+	package
+		INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml
+	xmlns:android
+		ADDED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml:2:23-81
+uses-sdk
+INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml reason: use-sdk injection requested
+INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml
+INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml
+	android:targetSdkVersion
+		INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml
+	android:minSdkVersion
+		INJECTED from /Users/lexchien/Documents/git/BabyGrowthApp/Android/BabyGrowth/core/model/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2790240086751323317.xml

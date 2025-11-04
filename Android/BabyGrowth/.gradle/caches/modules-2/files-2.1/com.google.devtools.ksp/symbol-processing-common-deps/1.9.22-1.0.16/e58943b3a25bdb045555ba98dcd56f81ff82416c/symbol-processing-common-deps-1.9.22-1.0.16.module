@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.google.devtools.ksp",
+    "module": "symbol-processing-common-deps",
+    "version": "1.9.22-1.0.16",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "symbol-processing-common-deps-1.9.22-1.0.16.jar",
+          "url": "symbol-processing-common-deps-1.9.22-1.0.16.jar",
+          "size": 12828,
+          "sha512": "42b48ae7b670800c4ef46367c66c43b56abdba84559e0d4a18cfd6f7832b3ca1838edc3de94ec8b94199119a8d8d4dee1b968be3611e69ddf402f852d11f5c7d",
+          "sha256": "f0c5d05ff0933d9b12e24c9de8a81b3c88b27ed2d997cf8a97726c845cb22f71",
+          "sha1": "480a4440c817be4e3e8d4fd1f7215d969bff5d81",
+          "md5": "8d44d7ac1551c20ef562717c5f90c366"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "symbol-processing-common-deps-1.9.22-1.0.16.jar",
+          "url": "symbol-processing-common-deps-1.9.22-1.0.16.jar",
+          "size": 12828,
+          "sha512": "42b48ae7b670800c4ef46367c66c43b56abdba84559e0d4a18cfd6f7832b3ca1838edc3de94ec8b94199119a8d8d4dee1b968be3611e69ddf402f852d11f5c7d",
+          "sha256": "f0c5d05ff0933d9b12e24c9de8a81b3c88b27ed2d997cf8a97726c845cb22f71",
+          "sha1": "480a4440c817be4e3e8d4fd1f7215d969bff5d81",
+          "md5": "8d44d7ac1551c20ef562717c5f90c366"
+        }
+      ]
+    }
+  ]
+}

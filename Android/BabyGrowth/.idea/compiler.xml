@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="21">
+      <module name="BabyAPP.app" target="21" />
+      <module name="BabyAPP.benchmark" target="21" />
+      <module name="BabyAPP.core.data" target="21" />
+      <module name="BabyAPP.core.model" target="21" />
+      <module name="BabyAPP.core.ui" target="21" />
+      <module name="BabyAPP.feature.child" target="21" />
+      <module name="BabyAPP.feature.export" target="21" />
+      <module name="BabyAPP.feature.measurement" target="21" />
+      <module name="BabyAPP.feature.settings" target="21" />
+      <module name="BabyAPP.lms" target="21" />
+      <module name="BabyAPP.ui-test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
